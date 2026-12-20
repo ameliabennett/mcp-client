@@ -1,0 +1,16 @@
+{
+  "client_id": "https://ameliabennett.github.io/mcp-client/client-metadata.json",
+  "client_name": "Antigravity Simplify MCP",
+  "redirect_uris": [
+    "http://localhost:33679/oauth/callback",
+    "http://127.0.0.1:33679/oauth/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none"
+}
